@@ -1,0 +1,5 @@
+Article Stats
+Total Characters: 2076
+Total Words: 313
+Total Lines: 21
+Num Of Punctuation Marks: 50
